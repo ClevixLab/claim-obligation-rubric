@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this rubric, please cite the accompanying paper."
+title: "Claim Obligation Rubric"
+abstract: >-
+  A pen-and-paper rubric for identifying what a computational research claim
+  asserts, and therefore what would have to be checked before it is warranted.
+  Six claim dimensions with operational identification criteria, a Claim
+  Obligation Card template, worked examples, and a protocol for testing whether
+  claim typing is reliable between readers.
+authors:
+  - family-names: "Truong"
+    given-names: "Xuan Khanh"
+    affiliation: "H&K Research Studio, Hanoi, Vietnam"
+    email: "khanh@clevix.vn"
+version: "1.0.0"
+date-released: "2026-08-08"
+license: CC-BY-4.0
+repository-code: "https://github.com/ClevixLab/claim-obligation-rubric"
+keywords:
+  - scientific claims
+  - falsification
+  - verification
+  - AI-assisted research
+  - research agents
+preferred-citation:
+  type: conference-paper
+  title: >-
+    Reproducible, Traceable, and Robust, Yet Still Unwarranted: Toward
+    Claim-Typed Falsification in AI-Assisted Research
+  authors:
+    - family-names: "Truong"
+      given-names: "Xuan Khanh"
+  collection-title: >-
+    Proceedings of the 3rd International Conference on AI new Technology and
+    open Discussion (ICAITD 2026)
+  year: 2026
+  notes: "TO BE UPDATED with page numbers and DOI on publication."
